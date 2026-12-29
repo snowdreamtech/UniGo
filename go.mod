@@ -1,6 +1,6 @@
 module github.com/snowdreamtech/unigo
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/ProtonMail/gopenpgp/v2 v2.10.0
