@@ -1,5 +1,31 @@
 # Changelog
 
+## [0.5.1](https://github.com/snowdreamtech/UniGo/compare/v0.5.0...v0.5.1) (2026-12-30)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** upgrade golang.org/x/net to v0.64.0 ([9657c78](https://github.com/snowdreamtech/UniGo/commit/9657c78981b6028f055a86d4723b450792983d2e))
+
+
+### ♻️ Miscellaneous Chores
+
+* **deps:** bump dompurify in /docs in the all-dependencies group ([45aeda5](https://github.com/snowdreamtech/UniGo/commit/45aeda5442d82ce78a029fca4e1aafec83d90b23))
+* **deps:** bump postcss in /docs in the all-dependencies group ([bbefbce](https://github.com/snowdreamtech/UniGo/commit/bbefbcea5cd8adcc50f43efc140eda5e5f3a39ab))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([7f6e0ea](https://github.com/snowdreamtech/UniGo/commit/7f6e0ea14d29f4ba21aa0dba9b2922ff30190334))
+* **deps:** bump the all-dependencies group in /docs with 2 updates ([b1536d5](https://github.com/snowdreamtech/UniGo/commit/b1536d558b54f000fb99749c1e0dbece9deb889a))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([140f19f](https://github.com/snowdreamtech/UniGo/commit/140f19f2b0600b6b37a98be6bdd557bf0f20166d))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([9c82837](https://github.com/snowdreamtech/UniGo/commit/9c828372252d26877fc361fd2e93332e28c4bfc4))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([f09c8a6](https://github.com/snowdreamtech/UniGo/commit/f09c8a61d800fa282c57d30ec28697e3f2ee9d9f))
+* **deps:** bump the all-dependencies group in /docs with 3 updates ([6b41b07](https://github.com/snowdreamtech/UniGo/commit/6b41b078b24a0495f36f57d307722852f692d0c6))
+* **deps:** sync dependabot config and unirtm toolchain ([4d66de0](https://github.com/snowdreamtech/UniGo/commit/4d66de0a4f75526afa364d3c7c7142edc2138f25))
+* **deps:** sync dependabot config and unirtm toolchain ([644c594](https://github.com/snowdreamtech/UniGo/commit/644c5944633bbe92bf9d99e761af676e7aa83908))
+* **deps:** upgrade Go to 1.27.4 fixing net/http GO-2026-6859 vulnerability ([6ebc6bc](https://github.com/snowdreamtech/UniGo/commit/6ebc6bc29c976feb53dac62edd789ce026bda031))
+* merge upstream/dev into dev ([df50f7b](https://github.com/snowdreamtech/UniGo/commit/df50f7b1bd53f622bde9ae2a0fff126f44b51774))
+* **merge:** merge upstream/dev into dev ([9a11f2b](https://github.com/snowdreamtech/UniGo/commit/9a11f2b88448c0957cbd8e8ebaedd2d762048d6d))
+* release main ([01ad6a3](https://github.com/snowdreamtech/UniGo/commit/01ad6a3152672be9f924d6112a2026828a2da650))
+* **toolchain:** upgrade go to 1.27.5 ([334a7b4](https://github.com/snowdreamtech/UniGo/commit/334a7b42d2b13dfac493c3dcf3580dce4c930321))
+
 ## [0.5.0](https://github.com/snowdreamtech/UniGo/compare/v0.4.0...v0.5.0) (2026-11-09)
 
 
